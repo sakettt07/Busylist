@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "business_lists",
+  "info": {
+    "singularName": "business-list",
+    "pluralName": "business-lists",
+    "displayName": "BusinessList"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "address": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::category.category",
+      "inversedBy": "business_lists"
+    },
+    "createdby": {
+      "type": "email"
+    },
+    "isPremium": {
+      "type": "boolean"
+    },
+    "phone": {
+      "type": "text"
+    },
+    "website": {
+      "type": "text"
+    }
+  }
+}
